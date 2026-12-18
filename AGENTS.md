@@ -4,7 +4,7 @@
 
 ## Tooling
 
-- CI pins Foundry v1.7.1 (`.github/workflows/test.yml`). Use the same version locally (`foundryup --install v1.7.1`): another version's `forge fmt` reformats files you didn't touch.
+- CI pins Foundry v1.10.1 (`.github/workflows/test.yml`). Use the same version locally (`foundryup --install v1.10.1`): another version's `forge fmt` reformats files you didn't touch.
 
 ## Mainnet config
 

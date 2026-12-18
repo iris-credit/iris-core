@@ -9,6 +9,9 @@ optimizer = true
 optimizer_runs = 800
 bytecode_hash = "none"
 ignored_warnings_from = ["lib"]
+# A test runs as one transaction: the periphery unit tests set Bundler3's transient storage in one call and read it in
+# the next.
+isolate = false
 fs_permissions = [
     { access = "read", path = "./config" },
     { access = "read-write", path = "./deployments" },
