@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: GPL-2.0-or-later
 pragma solidity ^0.8.0;
 
-import "../ForkTest.t.sol";
+import "../../ForkTest.t.sol";
 
 import {IPool} from "@aave/contracts/interfaces/IPool.sol";
 import {IPriceOracleGetter} from "@aave/contracts/interfaces/IPriceOracleGetter.sol";
