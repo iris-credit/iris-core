@@ -37,6 +37,7 @@ abstract contract NetworkConfig is CommonBase {
             setAddress("stETH", json.readAddress(".tokens.stETH"));
             setAddress("wstETH", json.readAddress(".tokens.wstETH"));
             setAddress("weETH", json.readAddress(".tokens.weETH"));
+            setAddress("USDe", json.readAddress(".tokens.USDe"));
             setAddress("aaveV3Pool", json.readAddress(".venues.aaveV3.address"));
             setAddress("morphoBlue", json.readAddress(".venues.morphoBlue.address"));
             setAddress("sparkLendPool", json.readAddress(".venues.sparkLend.address"));
