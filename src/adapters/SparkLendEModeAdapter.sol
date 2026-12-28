@@ -12,7 +12,7 @@ import {WAD, ORACLE_PRICE_SCALE} from "../libraries/ConstantsLib.sol";
 import {MathLib} from "../libraries/MathLib.sol";
 import {IVenueAdapter} from "../interfaces/IVenueAdapter.sol";
 
-/// @dev `data` is empty for no e-mode, `abi.encode(pool, categoryId)` otherwise. The pool is included because
+/// @dev `data` is empty for no e-mode, `abi.encode(pool, categoryId)` otherwise.
 /// @dev Category ids are per pool, while Iris accepts an enabled data on every venue.
 /// @dev Requires the e-mode of Aave v3.0 or v3.1.
 contract SparkLendEModeAdapter is IVenueAdapter {
@@ -50,7 +50,7 @@ contract SparkLendEModeAdapter is IVenueAdapter {
     }
 
     /// @dev Aave sends the borrowed underlying to `msg.sender`.
-    /// @dev Refuses a category with a price source. the pool's prices would differ from `price`.
+    /// @dev Refuses a category with a price source, since the pool's prices would differ from `price`.
     function enter(
         address collateralToken,
         uint256 collateral,
